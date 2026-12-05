@@ -36,9 +36,9 @@ www.pixiv.net##.banner
 ! XDA video ads
 www.xda-developers.com##div#adsninja-ad-zone-companion
 
-! 9to5google 文章底部影片
-9to5google.com##.ninetofive-jamx-video.widget
-! 9to5google 文章底部Podcast
-9to5google.com##.ninetofive-jamx-player.widget
-! 9to5google 文章底部YouTube嵌入
-9to5google.com##.article__youtube-video
+! 9to5 文章底部影片
+9to5google.com,9to5mac.com##.ninetofive-jamx-video.widget
+! 9to5 文章底部Podcast
+9to5google.com,9to5mac.com##.ninetofive-jamx-player.widget
+! 9to5 文章底部YouTube嵌入
+9to5google.com,9to5mac.com##.article__youtube-video
