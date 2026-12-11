@@ -42,3 +42,6 @@ www.xda-developers.com##div#adsninja-ad-zone-companion
 9to5google.com,9to5mac.com##.ninetofive-jamx-player.widget
 ! 9to5 文章底部YouTube嵌入
 9to5google.com,9to5mac.com##.article__youtube-video
+
+! imgur explore posts
+imgur.com##.UploadSpinner-contentWrapper
