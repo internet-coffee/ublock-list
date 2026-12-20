@@ -60,3 +60,6 @@ pixiv.net##div[data-ga4-label="ranking_content"]
 pixiv.net##div[data-ga4-label="trend_tag_section_content"]
 pixiv.net##div[data-ga4-label="pixivision_content"]
 pixiv.net##div[data-ga4-label="new_works_content"]
+
+! GitHub Top Repositories
+github.com##div.d-block.d-md-none
