@@ -39,6 +39,8 @@ www.xda-developers.com##div#adsninja-ad-zone-companion
 9to5google.com,9to5mac.com##div.cross-site-feed.featured-items
 ! 9to5 首頁投票
 9to5google.com,9to5mac.com##aside.home-poll
+! 9to5 首頁 Featured
+9to5google.com,9to5mac.com##.featured-grid.container.flex-lg
 ! 9to5 文章底部 YouTube 嵌入
 9to5google.com,9to5mac.com##.article__youtube-video
 ! 9to5 文章底部 Featured
