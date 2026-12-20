@@ -29,19 +29,22 @@ www.threads.com##body>div:last-of-type:not([id]):has([role="dialog"])
 
 ! DuckDuckGo mobile footer
 duckduckgo.com##.footer > div
-
-! Pixiv premium promotion
-www.pixiv.net##.banner
+! 嘗試使用 DuckDuckGo 瀏覽器
+duckduckgo.com##div[data-testid="serp-atb-btn"]
 
 ! XDA video ads
 www.xda-developers.com##div#adsninja-ad-zone-companion
 
-! 9to5 文章底部影片
-9to5google.com,9to5mac.com##.ninetofive-jamx-video.widget
-! 9to5 文章底部 Podcast
-9to5google.com,9to5mac.com##.ninetofive-jamx-player.widget
+! 9to5 跨網站內容推廣
+9to5google.com,9to5mac.com##div.cross-site-feed.featured-items
+! 9to5 首頁投票
+9to5google.com,9to5mac.com##aside.home-poll
 ! 9to5 文章底部 YouTube 嵌入
 9to5google.com,9to5mac.com##.article__youtube-video
+! 9to5 文章底部 Featured
+9to5google.com,9to5mac.com##div.featured-items
+! 9to5 留言區塊
+9to5google.com,9to5mac.com##[data-spotim-module]
 
 ! imgur explore posts
 imgur.com##.UploadSpinner-contentWrapper
