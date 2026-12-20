@@ -48,3 +48,12 @@ imgur.com##.UploadSpinner-contentWrapper
 
 ! PiunikaWeb 文章底部 PiunikaWeb’s Take
 piunikaweb.com##.post-inner-content>div:not([class]):has(>div>div>span~span[style~="uppercase;"])
+
+! pixiv 首頁封鎖元素
+pixiv.net##[data-ga4-label="work_content"][data-ga4-entity-id^="collection/"]
+pixiv.net##[data-ga4-label="work_content"][data-ga4-entity-id^="novel/"]
+pixiv.net##[data-ga4-label="work_content"][data-ga4-entity-id^="manga/"]
+pixiv.net##div[data-ga4-label="ranking_content"]
+pixiv.net##div[data-ga4-label="trend_tag_section_content"]
+pixiv.net##div[data-ga4-label="pixivision_content"]
+pixiv.net##div[data-ga4-label="new_works_content"]
