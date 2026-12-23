@@ -1,0 +1,8 @@
+! Title: DuckDuckGo AI blocker
+
+! Search Assist
+duckduckgo.com##a[data-assist-icon-trigger]
+! Duck.ai
+duckduckgo.com###react-ai-button-slot
+! AI Overview
+duckduckgo.com##[data-react-module-id="wikinlp"]
